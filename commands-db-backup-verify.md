@@ -1,4 +1,4 @@
----
+```yaml
 command: db-backup-verify
 group: db
 backing_script: ~/.claude/scripts/db-backup-verify.sh
@@ -15,7 +15,7 @@ project_yaml_fields:
   - database.backup.retention_days
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /db-backup-verify
 

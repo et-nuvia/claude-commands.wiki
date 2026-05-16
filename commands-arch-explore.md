@@ -1,4 +1,4 @@
----
+```yaml
 command: arch-explore
 group: architecture
 backing_script: ~/.claude/scripts/arch-explore.sh
@@ -11,7 +11,7 @@ requires_project_knowledge: optional
 project_knowledge_sections:
   - "## Domain Glossary"
   - "## Architecture Decisions"
----
+```
 
 # /arch-explore
 

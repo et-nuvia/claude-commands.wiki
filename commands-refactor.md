@@ -1,4 +1,4 @@
----
+```yaml
 command: refactor
 group: code-quality
 backing_script: ~/.claude/scripts/refactor.sh
@@ -11,7 +11,7 @@ project_yaml_fields:
 requires_project_knowledge: optional
 project_knowledge_sections:
   - "## Architecture Decisions"
----
+```
 
 # /refactor
 

@@ -1,4 +1,4 @@
----
+```yaml
 command: praxis-contract
 group: outlier
 backing_script: ~/.claude/scripts/praxis-contract.sh
@@ -9,7 +9,7 @@ requires_project_yaml: none
 project_yaml_fields: []
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /praxis-contract
 

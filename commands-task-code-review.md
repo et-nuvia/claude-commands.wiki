@@ -1,4 +1,4 @@
----
+```yaml
 command: task-code-review
 group: task-lifecycle
 backing_script: ~/.claude/scripts/task-code-review.sh
@@ -15,7 +15,7 @@ project_knowledge_sections:
   - Architecture decisions
   - Service responsibility map
   - Business rules
----
+```
 
 # /task-code-review
 

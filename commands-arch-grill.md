@@ -1,4 +1,4 @@
----
+```yaml
 command: arch-grill
 group: architecture
 backing_script: ~/.claude/scripts/arch-grill.sh
@@ -10,7 +10,7 @@ project_yaml_fields: []
 requires_project_knowledge: optional
 project_knowledge_sections:
   - "## Domain Glossary"
----
+```
 
 # /arch-grill
 

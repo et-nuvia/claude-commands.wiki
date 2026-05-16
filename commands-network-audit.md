@@ -1,4 +1,4 @@
----
+```yaml
 command: network-audit
 group: audit
 backing_script: ~/.claude/scripts/analyze-har.py
@@ -9,7 +9,7 @@ requires_project_yaml: none
 project_yaml_fields: []
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /network-audit
 

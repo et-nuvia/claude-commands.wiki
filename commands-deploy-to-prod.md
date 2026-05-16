@@ -1,4 +1,4 @@
----
+```yaml
 command: deploy-to-prod
 group: deploy
 backing_script: ~/.claude/scripts/deploy-to-prod.sh
@@ -16,7 +16,7 @@ project_yaml_fields:
   - deployment.staging.url
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /deploy-to-prod
 

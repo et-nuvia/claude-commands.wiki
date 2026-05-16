@@ -1,4 +1,4 @@
----
+```yaml
 command: db-schema-sync
 group: db
 backing_script: ~/.claude/scripts/db-schema-sync.sh
@@ -24,7 +24,7 @@ project_yaml_fields:
   - schema_sync.auto_describe.context_file
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /db-schema-sync
 

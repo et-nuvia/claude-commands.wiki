@@ -1,4 +1,4 @@
----
+```yaml
 command: testing-audit
 group: audit
 backing_script: ~/.claude/scripts/testing-audit.sh
@@ -12,7 +12,7 @@ project_yaml_fields:
   - testing.min_coverage
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /testing-audit
 

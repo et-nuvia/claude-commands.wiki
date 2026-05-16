@@ -1,4 +1,4 @@
----
+```yaml
 command: git-commit
 group: git
 backing_script: ~/.claude/scripts/git-commit.sh
@@ -7,7 +7,7 @@ runtime: ~5-30s
 destructive: false
 requires_project_yaml: none
 requires_project_knowledge: none
----
+```
 
 # /git-commit
 

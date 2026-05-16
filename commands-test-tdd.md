@@ -1,4 +1,4 @@
----
+```yaml
 command: test-tdd
 group: code-quality
 backing_script: ~/.claude/scripts/test-tdd.sh
@@ -11,7 +11,7 @@ project_yaml_fields:
   - testing.framework
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /test-tdd
 

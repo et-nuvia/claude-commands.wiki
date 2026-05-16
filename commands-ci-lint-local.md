@@ -1,4 +1,4 @@
----
+```yaml
 command: ci-lint-local
 group: code-quality
 backing_script: ~/.claude/scripts/ci-lint-local.sh
@@ -10,7 +10,7 @@ project_yaml_fields:
   - ci.platform
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /ci-lint-local
 

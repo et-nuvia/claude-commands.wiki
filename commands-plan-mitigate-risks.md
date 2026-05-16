@@ -1,4 +1,4 @@
----
+```yaml
 command: plan-mitigate-risks
 group: outlier
 backing_script: ~/.claude/scripts/plan-mitigate-risks.sh
@@ -9,7 +9,7 @@ requires_project_yaml: none
 project_yaml_fields: []
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /plan-mitigate-risks
 

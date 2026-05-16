@@ -1,4 +1,4 @@
----
+```yaml
 command: infra-verify
 group: infra
 backing_script: ~/.claude/scripts/infra-verify.sh
@@ -12,7 +12,7 @@ project_yaml_fields:
   - infrastructure.repo.type
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /infra-verify
 

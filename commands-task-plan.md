@@ -1,4 +1,4 @@
----
+```yaml
 command: task-plan
 group: task-lifecycle
 backing_script: ~/.claude/scripts/task-plan.sh
@@ -18,7 +18,7 @@ project_knowledge_sections:
   - Service maps
   - Integration flows
   - Business rules
----
+```
 
 # /task-plan
 

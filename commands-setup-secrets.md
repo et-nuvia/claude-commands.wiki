@@ -1,4 +1,4 @@
----
+```yaml
 command: setup-secrets
 group: project-config
 backing_script: ~/.claude/scripts/setup-secrets.sh
@@ -13,7 +13,7 @@ project_yaml_fields:
   - secrets.infisical.project_id
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /setup-secrets
 

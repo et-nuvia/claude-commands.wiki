@@ -1,4 +1,4 @@
----
+```yaml
 command: project-config
 group: project-config
 backing_script: ~/.claude/scripts/project-config.sh
@@ -22,7 +22,7 @@ project_yaml_fields:
   - secrets.required
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /project-config
 

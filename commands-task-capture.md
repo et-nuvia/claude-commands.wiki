@@ -1,4 +1,4 @@
----
+```yaml
 command: task-capture
 group: task-lifecycle
 backing_script: ~/.claude/scripts/task-capture.sh
@@ -19,7 +19,7 @@ project_knowledge_sections:
   - Service maps
   - Integration flows
   - Business rules
----
+```
 
 # /task-capture
 

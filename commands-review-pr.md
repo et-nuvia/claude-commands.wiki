@@ -1,4 +1,4 @@
----
+```yaml
 command: review-pr
 group: git
 backing_script: ~/.claude/scripts/review-pr.sh
@@ -11,7 +11,7 @@ project_yaml_fields:
   - git.repo
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /review-pr
 

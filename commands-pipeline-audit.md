@@ -1,4 +1,4 @@
----
+```yaml
 command: pipeline-audit
 group: audit
 backing_script: ~/.claude/scripts/pipeline-audit.sh
@@ -13,7 +13,7 @@ project_yaml_fields:
   - deployment.strategy
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /pipeline-audit
 

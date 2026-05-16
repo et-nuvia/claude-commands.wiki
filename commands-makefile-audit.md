@@ -1,4 +1,4 @@
----
+```yaml
 command: makefile-audit
 group: audit
 backing_script: ~/.claude/scripts/makefile-audit.sh
@@ -11,7 +11,7 @@ project_yaml_fields:
   - testing.min_coverage
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /makefile-audit
 

@@ -1,4 +1,4 @@
----
+```yaml
 command: rotate-secret
 group: project-config
 backing_script: ~/.claude/scripts/rotate-secret.sh
@@ -13,7 +13,7 @@ project_yaml_fields:
   - secrets.rotation.schedules
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /rotate-secret
 

@@ -1,4 +1,4 @@
----
+```yaml
 command: pipeline-create
 group: generators
 backing_script: ~/.claude/scripts/pipeline-create.sh
@@ -13,7 +13,7 @@ project_yaml_fields:
   - docker.registry
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /pipeline-create
 

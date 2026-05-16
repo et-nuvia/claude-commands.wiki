@@ -1,4 +1,4 @@
----
+```yaml
 command: upgrade-dependencies
 group: code-quality
 backing_script: ~/.claude/scripts/upgrade-dependencies.sh
@@ -10,7 +10,7 @@ project_yaml_fields:
   - testing.command
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /upgrade-dependencies
 

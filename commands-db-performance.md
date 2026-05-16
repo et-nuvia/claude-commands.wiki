@@ -1,4 +1,4 @@
----
+```yaml
 command: db-performance
 group: db
 backing_script: ~/.claude/scripts/db-performance.sh
@@ -13,7 +13,7 @@ project_yaml_fields:
   - database.connection.user
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /db-performance
 

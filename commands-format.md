@@ -1,4 +1,4 @@
----
+```yaml
 command: format
 group: code-quality
 backing_script: ~/.claude/scripts/format.sh
@@ -9,7 +9,7 @@ requires_project_yaml: optional
 project_yaml_fields: []
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /format
 

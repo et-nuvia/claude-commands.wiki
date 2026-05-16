@@ -1,4 +1,4 @@
----
+```yaml
 command: git-rebase
 group: git
 backing_script: ~/.claude/scripts/git-rebase.sh
@@ -9,7 +9,7 @@ requires_project_yaml: none
 project_yaml_fields: []
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /git-rebase
 

@@ -1,4 +1,4 @@
----
+```yaml
 command: deploy-ansible
 group: deploy
 backing_script: ~/.claude/scripts/deploy-ansible.sh
@@ -9,7 +9,7 @@ requires_project_yaml: optional
 project_yaml_fields: []
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /deploy-ansible
 

@@ -1,4 +1,4 @@
----
+```yaml
 command: ops-monitoring
 group: ops
 backing_script: ~/.claude/scripts/ops-monitoring.sh
@@ -10,7 +10,7 @@ project_yaml_fields:
   - docker.services
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /ops-monitoring
 

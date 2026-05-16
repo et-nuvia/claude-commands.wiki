@@ -1,4 +1,4 @@
----
+```yaml
 command: project-context
 group: project-config
 backing_script: ~/.claude/scripts/project-context.sh
@@ -12,7 +12,7 @@ project_yaml_fields:
   - stack.frameworks
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /project-context
 

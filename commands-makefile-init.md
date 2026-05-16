@@ -1,4 +1,4 @@
----
+```yaml
 command: makefile-init
 group: generators
 backing_script: ~/.claude/scripts/generate-makefile.sh
@@ -13,7 +13,7 @@ project_yaml_fields:
   - components[].service
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /makefile-init
 

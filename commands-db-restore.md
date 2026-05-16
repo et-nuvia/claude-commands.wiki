@@ -1,4 +1,4 @@
----
+```yaml
 command: db-restore
 group: db
 backing_script: ~/.claude/scripts/db-restore.sh
@@ -14,7 +14,7 @@ project_yaml_fields:
   - database.backup.directory
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /db-restore
 

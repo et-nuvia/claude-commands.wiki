@@ -1,4 +1,4 @@
----
+```yaml
 command: task-continue
 group: task-lifecycle
 backing_script: ~/.claude/scripts/task-continue.sh
@@ -16,7 +16,7 @@ project_knowledge_sections:
   - Entity relationships
   - Business rules
   - Integration flows
----
+```
 
 # /task-continue
 

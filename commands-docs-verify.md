@@ -1,4 +1,4 @@
----
+```yaml
 command: docs-verify
 group: code-quality
 backing_script: ~/.claude/scripts/docs-verify.sh
@@ -9,7 +9,7 @@ requires_project_yaml: none
 project_yaml_fields: []
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /docs-verify
 

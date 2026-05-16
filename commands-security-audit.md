@@ -1,4 +1,4 @@
----
+```yaml
 command: security-audit
 group: audit
 backing_script: ~/.claude/scripts/security-scan.sh  # plus sibling scripts per type
@@ -13,7 +13,7 @@ project_yaml_fields:
   - ci.platform
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /security-audit
 

@@ -1,4 +1,4 @@
----
+```yaml
 command: task-audit
 group: task-lifecycle
 backing_script: ~/.claude/scripts/task-audit.sh
@@ -14,7 +14,7 @@ project_knowledge_sections:
   - Entity relationships
   - Business rules
   - Integration flows
----
+```
 
 # /task-audit
 

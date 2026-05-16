@@ -1,4 +1,4 @@
----
+```yaml
 command: docker-audit
 group: audit
 backing_script: ~/.claude/scripts/docker-audit.py
@@ -11,7 +11,7 @@ project_yaml_fields:
   - docker.services
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /docker-audit
 

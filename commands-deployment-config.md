@@ -1,4 +1,4 @@
----
+```yaml
 command: deployment-config
 group: deploy
 backing_script: ~/.claude/scripts/deployment-config.sh
@@ -16,7 +16,7 @@ project_yaml_fields:
   - deployment.production.url
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /deployment-config
 

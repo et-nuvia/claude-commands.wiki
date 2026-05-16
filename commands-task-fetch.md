@@ -1,4 +1,4 @@
----
+```yaml
 command: task-fetch
 group: task-lifecycle
 backing_script: ~/.claude/scripts/task-fetch.sh
@@ -13,7 +13,7 @@ project_yaml_fields:
   - task_management.gitlab.project_id
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /task-fetch
 

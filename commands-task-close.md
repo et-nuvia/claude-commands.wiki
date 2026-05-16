@@ -1,4 +1,4 @@
----
+```yaml
 command: task-close
 group: task-lifecycle
 backing_script: ~/.claude/scripts/task-close.sh
@@ -17,7 +17,7 @@ project_knowledge_sections:
   - Entity relationships
   - Business rules
   - Integration flows
----
+```
 
 # /task-close
 

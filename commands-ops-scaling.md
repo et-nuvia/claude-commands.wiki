@@ -1,4 +1,4 @@
----
+```yaml
 command: ops-scaling
 group: ops
 backing_script: ~/.claude/scripts/ops-scaling.sh
@@ -9,7 +9,7 @@ requires_project_yaml: none
 project_yaml_fields: []
 requires_project_knowledge: none
 project_knowledge_sections: []
----
+```
 
 # /ops-scaling
 
