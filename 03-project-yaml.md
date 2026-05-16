@@ -8,7 +8,7 @@ will not run without these fields present.
 
 - **Schema (source of truth)**: [`schemas/project.schema.json`](../../schemas/project.schema.json)
 - **Fully-populated example**: [`templates/PROJECT.yaml.example`](../../templates/PROJECT.yaml.example)
-- **Bootstrap a new file**: `/project-config` ([wiki](commands/project-config.md))
+- **Bootstrap a new file**: `/project-config` ([wiki](commands-project-config.md))
 
 > **Tip.** Each command wiki page declares the exact `project_yaml_fields`
 > it reads. When a script errors with "field missing," cross-reference the
