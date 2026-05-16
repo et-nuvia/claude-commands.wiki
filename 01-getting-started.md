@@ -32,7 +32,7 @@ $EDITOR ~/.claude/profiles/active.yaml
 ```
 
 Fill in your identity, then configure at least one environment. See
-[Customization](06-customization.md) for what each field does.
+[Customization](06-customization) for what each field does.
 
 `active.yaml` is gitignored — your personal values never get committed.
 

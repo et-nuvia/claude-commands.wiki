@@ -8,7 +8,7 @@ will not run without these fields present.
 
 - **Schema (source of truth)**: [`schemas/project.schema.json`](../../schemas/project.schema.json)
 - **Fully-populated example**: [`templates/PROJECT.yaml.example`](../../templates/PROJECT.yaml.example)
-- **Bootstrap a new file**: `/project-config` ([wiki](commands-project-config.md))
+- **Bootstrap a new file**: `/project-config` ([wiki](commands-project-config))
 
 > **Tip.** Each command wiki page declares the exact `project_yaml_fields`
 > it reads. When a script errors with "field missing," cross-reference the
@@ -201,6 +201,6 @@ will point you at the offending field path.
 
 - Per-command field requirements: each [command wiki page](commands/) lists
   its `project_yaml_fields` in the frontmatter
-- Catalog of commands by group: [04-command-catalog.md](04-command-catalog.md)
+- Catalog of commands by group: [04-command-catalog.md](04-command-catalog)
 - Schema source: [`schemas/project.schema.json`](../../schemas/project.schema.json)
 - Template: [`templates/PROJECT.yaml.example`](../../templates/PROJECT.yaml.example)
