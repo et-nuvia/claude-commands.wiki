@@ -14,6 +14,9 @@ profile, and get a consistent workflow across every project.
 - [Getting Started](01-getting-started) — install, profile, first command
 - [Mental Model](02-mental-model) — how commands, scripts, skills, and
   profiles fit together
+- [The Profile File](13-profile-and-environment) — the per-machine
+  `active.yaml`: what goes in it, what's valid, and why environment is
+  declared rather than inferred
 - [PROJECT.yaml Reference](03-project-yaml) — required and optional fields
 - [Command Catalog](04-command-catalog) — every command, grouped by purpose
 
@@ -23,8 +26,16 @@ profile, and get a consistent workflow across every project.
   human owns the gap between steps
 - [Hooks](09-hooks) — optional Claude Code hooks shipped with this repo
   (notifications, auto-allow of repo scripts) — opt in per-hook
+- [Testing](10-testing) — how to run the Bats + Python suite, what each
+  file covers, and how to add new tests
 - [Templates and Documents](05-templates-and-docs) — TSK, PLN, RCA, and
   friends
+- [Skills and Subagents](11-skills-and-subagents) — on-demand reference
+  knowledge, the agent roster, and how to pick a model without
+  overpaying 5×
+- [Worktrees and Docker Isolation](12-worktrees-and-docker) — the default
+  task-isolation mode, and why an unconfigured worktree runs your
+  migrations against the wrong checkout
 - [Customization](06-customization) — adding your own commands and skills
 - [Contributing](07-contributing) — how to land changes
 
